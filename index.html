@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontrunner — which Hacker News stories take off</title>
+<meta name="description" content="A model trained on settled Hacker News stories scores the last few hours of submissions by how likely each is to reach 100 points.">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand"><span class="mark">FR</span> Frontrunner</div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/live" data-route="live">Live</a>
+    <a href="#/model" data-route="model">Model</a>
+    <a href="#/backtest" data-route="backtest">Backtest</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <p>Data: <a href="https://hn.algolia.com" rel="noopener">Hacker News search API</a>. A model is retrained once a day on stories whose score has settled; the scores below are for stories submitted in the last few hours.</p>
+  <p class="meta" id="foot-meta"></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
