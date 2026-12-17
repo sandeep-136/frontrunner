@@ -1,0 +1,40 @@
+name: Retrain and score
+
+on:
+  schedule:
+    - cron: "25 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "pipeline.py"
+      - "test_pipeline.py"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Tests
+        run: python3 -m unittest test_pipeline -v
+      - name: Retrain and score
+        run: python3 pipeline.py .
+      - name: Commit if anything changed
+        run: |
+          git config user.name "frontrunner-pipeline"
+          git config user.email "actions@users.noreply.github.com"
+          git add api/v1 model/model.joblib state/seen.json
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "model: retrain and score the last few hours"
+            git push
+          fi
