@@ -79,9 +79,9 @@ h1 { font-size: clamp(22px, 5.5vw, 30px); margin: 4px 0 6px; letter-spacing: -.0
 .metric .v { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 .metric .k { color: var(--muted); font-size: 12px; }
 
-.cal { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; align-items: end; height: 120px; margin-top: 8px; }
-.cal .col { display: grid; align-content: end; gap: 2px; height: 100%; }
-.cal .bar { background: var(--panel-2); border-radius: 4px 4px 0 0; position: relative; }
+.cal { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; align-items: end; height: 132px; margin-top: 8px; }
+.cal .col { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; height: 100%; }
+.cal .bar { flex: 0 0 auto; min-height: 2px; background: var(--panel-2); border-radius: 4px 4px 0 0; }
 .cal .bar.pred { background: color-mix(in srgb, var(--cool) 55%, transparent); }
 .cal .bar.obs { background: var(--hot); }
 .cal .lbl { color: var(--muted); font-size: 10px; text-align: center; }
