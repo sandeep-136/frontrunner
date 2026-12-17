@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-17T10:12:15+00:00",
+  "pipeline_version": "1.0.0",
+  "source": "Hacker News (hn.algolia.com)",
+  "label": "reached 100 points",
+  "window": {
+    "from": "2026-09-13",
+    "to": "2026-10-18"
+  },
+  "training": {
+    "stories": 9456,
+    "hits": 410
+  },
+  "held_out": {
+    "stories": 2365
+  },
+  "model": {
+    "type": "logistic regression",
+    "C": 0.5,
+    "validation_roc_auc": 0.6252
+  },
+  "metrics": {
+    "roc_auc": 0.5993,
+    "average_precision": 0.0637,
+    "brier": 0.0487,
+    "base_rate": 0.0414,
+    "held_out": 2365,
+    "calibration": [
+      {
+        "predicted": 0.0303,
+        "observed": 0.0169,
+        "n": 296
+      },
+      {
+        "predicted": 0.0469,
+        "observed": 0.027,
+        "n": 296
+      },
+      {
+        "predicted": 0.0618,
+        "observed": 0.0405,
+        "n": 296
+      },
+      {
+        "predicted": 0.0752,
+        "observed": 0.0405,
+        "n": 296
+      },
+      {
+        "predicted": 0.0904,
+        "observed": 0.0405,
+        "n": 296
+      },
+      {
+        "predicted": 0.11,
+        "observed": 0.0407,
+        "n": 295
+      },
+      {
+        "predicted": 0.1417,
+        "observed": 0.0712,
+        "n": 295
+      },
+      {
+        "predicted": 0.2756,
+        "observed": 0.0542,
+        "n": 295
+      }
+    ]
+  },
+  "features": {
+    "raises": [
+      {
+        "feature": "author_hit_rate",
+        "weight": 11.1236
+      },
+      {
+        "feature": "domain_hit_rate",
+        "weight": 10.831
+      },
+      {
+        "feature": "models",
+        "weight": 0.8072
+      },
+      {
+        "feature": "google",
+        "weight": 0.7837
+      },
+      {
+        "feature": "meta",
+        "weight": 0.7199
+      },
+      {
+        "feature": "died",
+        "weight": 0.7104
+      },
+      {
+        "feature": "microsoft",
+        "weight": 0.6585
+      },
+      {
+        "feature": "chip",
+        "weight": 0.6208
+      }
+    ],
+    "lowers": [
+      {
+        "feature": "ai",
+        "weight": -0.9314
+      },
+      {
+        "feature": "is_show",
+        "weight": -0.6577
+      },
+      {
+        "feature": "domain:news.ycombinator.com",
+        "weight": -0.4732
+      },
+      {
+        "feature": "domain:youtube.com",
+        "weight": -0.4685
+      },
+      {
+        "feature": "agents",
+        "weight": -0.4325
+      },
+      {
+        "feature": "domain:medium.com",
+        "weight": -0.3706
+      },
+      {
+        "feature": "hour_competition",
+        "weight": -0.3345
+      },
+      {
+        "feature": "china",
+        "weight": -0.3316
+      }
+    ]
+  },
+  "errors": []
+}
