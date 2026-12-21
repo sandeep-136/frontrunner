@@ -43,8 +43,9 @@ function storyRow(item) {
   const height = Math.max(4, Math.round((item.probability || 0) * 100));
   const discussion = item.discussion || `https://news.ycombinator.com/item?id=${item.id}`;
   return `<li class="story">
-    <div class="pbar" title="Model probability of reaching ${state.live?.threshold ?? 100} points">
-      <span class="p">${pct(item.probability)}</span>
+    <div class="pbar" title="Model score, not a probability: higher means more likely to reach ${state.live?.threshold ?? 100} points">
+      <span class="p">${Math.round((item.probability || 0) * 100)}</span>
+      <span class="plabel">score</span>
       <span class="track"><span class="fill" style="height:${height}%"></span></span>
     </div>
     <div>
@@ -77,7 +78,18 @@ function viewLive() {
       <a href="#/live" data-filter="top" aria-current="${state.filter === "top" ? "page" : "false"}">Top 10</a>
     </div>
     ${body}
-    <p class="note" style="margin-top:14px">Probability means what it says: across the held-out window, stories the model scored near 5% reached ${threshold} points about that often. See <a href="#/model">the model</a> for the numbers.</p>`;
+    <p class="note" style="margin-top:14px">The score ranks stories; it is not a probability. Read the order, not the number, and see <a href="#/model">the model</a> for what this run measured.</p>`;
+}
+
+function meanPredicted(metrics) {
+  const bins = (metrics && metrics.calibration) || [];
+  const n = bins.reduce((sum, b) => sum + (b.n || 0), 0);
+  return n ? bins.reduce((sum, b) => sum + (b.predicted || 0) * (b.n || 0), 0) / n : null;
+}
+
+function topBin(metrics) {
+  const bins = (metrics && metrics.calibration) || [];
+  return bins.length ? bins[bins.length - 1] : null;
 }
 
 function calibrationChart(table) {
@@ -111,12 +123,12 @@ function viewModel() {
     </div>
     <div class="panel">
       <h2>What that means</h2>
-      <p class="note">Average precision ${metrics.average_precision} against a base rate of ${metrics.base_rate}: a story picked at random reaches the threshold ${pct(metrics.base_rate)} of the time, and the model's top of the list does about ${(metrics.average_precision / Math.max(metrics.base_rate, 0.0001)).toFixed(1)}× better. An AUC of ${metrics.roc_auc} is a real signal and a modest one — a title, a domain and an hour are not much to go on. The probabilities are calibrated rather than ranked-only, which is why they can be read as percentages.</p>
+      <p class="note">Average precision ${metrics.average_precision} against a base rate of ${metrics.base_rate}: a story picked at random reaches the threshold ${pct(metrics.base_rate)} of the time, and the model's top of the list does about ${(metrics.average_precision / Math.max(metrics.base_rate, 0.0001)).toFixed(1)}× better. An AUC of ${metrics.roc_auc} is a real signal and a modest one — a title, a domain and an hour are not much to go on. On this run its average prediction on held-out stories is ${meanPredicted(metrics) == null ? "not available" : `${Math.round(meanPredicted(metrics) * 100)}%`} against ${pct(metrics.base_rate)} of stories that actually reached the threshold. The score is built to rank, so read the order first and the number second.</p>
     </div>
     <div class="panel">
       <h2>Calibration on ${metrics.held_out} held-out stories</h2>
       ${calibrationChart(metrics.calibration)}
-      <p class="note" style="margin-top:10px">Bars close together mean the model's percentages can be trusted. Bars far apart would mean it is overconfident.</p>
+      <p class="note" style="margin-top:10px">Bars close together would mean the percentages can be trusted. ${(() => { const b = topBin(metrics); return b ? `In the top bin the model predicts about ${Math.round(b.predicted * 100)}% and ${Math.round(b.observed * 100)}% actually reached the threshold, on ${b.n} stories. One held-out window is a small sample, so read these bars as a check for this run, not a promise about the next one.` : "Each bar compares what the model predicted with what happened."; })()}</p>
     </div>
     <div class="panel features">
       <h2>What moves the score</h2>

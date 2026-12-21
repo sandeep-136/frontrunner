@@ -1,7 +1,7 @@
 /* Frontrunner service worker: cache the shell, refresh it in the background,
    and keep the last good API responses so the page opens offline. */
 
-const VERSION = "frontrunner-v1";
+const VERSION = "frontrunner-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", (event) => {

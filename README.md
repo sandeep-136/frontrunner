@@ -34,15 +34,21 @@ model is only ever run by the pipeline.
 
 ## The numbers, and what they do not mean
 
-Held-out on 2,365 stories: **ROC AUC 0.588**, **average precision 0.064** against
-a base rate of 0.043, **Brier 0.046**. The probabilities are calibrated (see the
-calibration chart on the model page), which is why they can be read as
-percentages rather than as a ranking.
+The model is retrained on a fresh sample every day, so its held-out metrics move
+a little with each run. The model page shows the current run: ROC AUC, average
+precision, the base rate, Brier score and the calibration bins, all measured on
+the newest slice of the window, which is never used for fitting. Nothing here
+quotes frozen figures, because they would be wrong the next morning.
 
-That is a real signal and a modest one. A title, a domain and an hour are not
-much to go on, and published attempts at this problem land in the same range. The
-model never sees early engagement, so it cannot tell that a story is already
-climbing. It was trained on one 35-day stretch and will age. The label is a score
+What the ranking is worth: it orders stories better than chance, and modestly. A
+title, a domain and an hour are not much to go on, and published attempts at this
+problem land in the same range. The score is a ranking, not a calibrated
+probability: on the held-out window the model's average prediction sits well
+above the share of stories that actually reach the threshold, so read the order,
+not the number. The model page prints both figures for the current run.
+
+The model never sees early engagement, so it cannot tell that a story is already
+climbing. It is trained on one 35-day stretch and will age. The label is a score
 threshold, not a judgement about quality.
 
 The strongest features are the author's and the domain's past hit rate. Among the

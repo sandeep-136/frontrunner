@@ -58,7 +58,8 @@ h1 { font-size: clamp(22px, 5.5vw, 30px); margin: 4px 0 6px; letter-spacing: -.0
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px;
 }
 .pbar { display: grid; gap: 4px; justify-items: center; }
-.pbar .p { font-variant-numeric: tabular-nums; font-weight: 800; font-size: 15px; }
+.pbar .p { font-variant-numeric: tabular-nums; font-weight: 800; font-size: 15px; line-height: 1; }
+.pbar .plabel { font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .pbar .track { width: 6px; height: 42px; background: var(--panel-2); border-radius: 999px; overflow: hidden; display: flex; align-items: flex-end; }
 .pbar .fill { width: 100%; background: linear-gradient(180deg, var(--hot), #ffb457); border-radius: 999px; }
 .story h2 { font-size: 16px; line-height: 1.32; margin: 0 0 4px; font-weight: 650; }
