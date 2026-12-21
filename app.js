@@ -72,7 +72,7 @@ function viewLive() {
     : `<div class="empty">No scores in this window yet.</div>`;
   return `
     <h1>What will take off</h1>
-    <p class="lede">${items.length} stories submitted in the last ${state.live.window_hours} hours, scored by a model trained on ${state.model?.training?.stories ?? "thousands of"} settled stories. The ten most likely are at the top of this list.</p>
+    <p class="lede">${items.length} stories submitted in the last ${state.live.window_hours} hours, scored by a model trained on ${state.model?.training?.stories ?? "thousands of"} settled stories. The ten highest scores are at the top of this list.</p>
     <div class="tabs" style="margin-bottom:14px">
       <a href="#/live" data-filter="all" aria-current="${state.filter === "all" ? "page" : "false"}">All ${items.length}</a>
       <a href="#/live" data-filter="top" aria-current="${state.filter === "top" ? "page" : "false"}">Top 10</a>
