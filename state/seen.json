@@ -3194,6 +3194,976 @@
       "at": "2026-12-20T10:15:11+00:00",
       "p": 0.0018,
       "title": "Bacteriorhodopsin"
+    },
+    "50989360": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1897,
+      "title": "I'm in Love with the Logo"
+    },
+    "50988958": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1424,
+      "title": "Go, 256-Bit ECC, and Post-Quantum Cryptography"
+    },
+    "50988069": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1252,
+      "title": "The bigger the room, the quieter it is"
+    },
+    "50988514": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1114,
+      "title": "My Internet Spaceship Got Pwned"
+    },
+    "50988333": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1112,
+      "title": "Windows Is Dying"
+    },
+    "50987178": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.1059,
+      "title": "OpenWRT 25.12.7 Is Here"
+    },
+    "50989214": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0976,
+      "title": "LineageOS 24 on the Lumia 950 XL"
+    },
+    "50988768": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0944,
+      "title": "A City Is Not a Tree (1965) [pdf]"
+    },
+    "50986843": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0939,
+      "title": "Wealth Shown to Scale"
+    },
+    "50987627": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0925,
+      "title": "Soar Atlas"
+    },
+    "50988510": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0923,
+      "title": "The Future of Software"
+    },
+    "50987260": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0922,
+      "title": "Free the Firmware"
+    },
+    "50986840": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0844,
+      "title": "Realtime Heat Map of Power Outages"
+    },
+    "50987600": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0843,
+      "title": "At the Margins of Progress"
+    },
+    "50986990": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0826,
+      "title": "Stencil made Tern open source"
+    },
+    "50988925": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0821,
+      "title": "Medea RFD 5: Soft-Forking Talos Linux"
+    },
+    "50988677": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0818,
+      "title": "Great Books About Apple History from 2025 and 2026"
+    },
+    "50988480": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0816,
+      "title": "Previously on AI a look back at 2026"
+    },
+    "50987997": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0793,
+      "title": "The XMPP Newsletter November 2026"
+    },
+    "50988390": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0789,
+      "title": "Official Notion for Linux"
+    },
+    "50988090": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0777,
+      "title": "When the Bat Sings (2014)"
+    },
+    "50988852": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0764,
+      "title": "Guix deployed on Top-500 supercomputer Adastra"
+    },
+    "50988362": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0759,
+      "title": "Video and Music from Any Link"
+    },
+    "50988822": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0757,
+      "title": "GNU launches \"Free the Firmware\" alongside Linux-libre 7.4"
+    },
+    "50987779": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0755,
+      "title": "I can ditch Xorg, thanks to ChatGPT"
+    },
+    "50987153": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0755,
+      "title": "What Was AlphaFold?"
+    },
+    "50988588": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0754,
+      "title": "Bowel and pancreatic cancer are rising in adults under 50"
+    },
+    "50986965": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0736,
+      "title": "Reflections on Trusting Trust by Ken Thompson (1984)"
+    },
+    "50988575": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0721,
+      "title": "What the HAL is a meta-harness?"
+    },
+    "50988523": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0717,
+      "title": "The State of Agentic Engineering"
+    },
+    "50987583": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0706,
+      "title": "The Open Source Firewall – IPFire"
+    },
+    "50988998": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0701,
+      "title": "NRF2240 RF Front-End Module"
+    },
+    "50988973": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0698,
+      "title": "Startup.eu Names Legora's CEO European Founder of 2026"
+    },
+    "50988207": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0698,
+      "title": "My First BillG Review"
+    },
+    "50987363": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0698,
+      "title": "Stop Fighting for Your Intelligence"
+    },
+    "50988917": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0682,
+      "title": "Tribute to Bill Moggridge: Grid Laptop for Sharing Stories (2012)"
+    },
+    "50986393": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0676,
+      "title": "I believe Anna's Archive did a planned exit"
+    },
+    "50989174": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0674,
+      "title": "Who Controls AI?"
+    },
+    "50986648": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0671,
+      "title": "Layered Agent Safety"
+    },
+    "50987490": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0667,
+      "title": "From \"token smog\" to architecture diff"
+    },
+    "50989173": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0664,
+      "title": "What 11,653 deep-tech job ads ask for: skills, pay and places"
+    },
+    "50988916": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0662,
+      "title": "We tested a 230k-line CRM written mostly by AI"
+    },
+    "50988134": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0656,
+      "title": "The best Squarespace site in 982 audits wouldn't make WordPress's top ten"
+    },
+    "50986460": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0656,
+      "title": "Xerox scanners alter numbers in scanned documents (2013)"
+    },
+    "50989138": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0654,
+      "title": "An introduction to electronics – Open Learn"
+    },
+    "50989126": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0645,
+      "title": "MitraStar Router 0-Day RCE Dropped on GitHub"
+    },
+    "50988111": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.064,
+      "title": "Recovering 5,797 Lost NASA MoonKAM Photos and Correcting a 23-Second Clock Drift"
+    },
+    "50988771": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0626,
+      "title": "Micro – Your personal AI workspace"
+    },
+    "50987792": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0621,
+      "title": "Achieving memory reductions by compiling our code with Bun 1.5.0 AOT"
+    },
+    "50988761": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0608,
+      "title": "Forked: A minimal, self-hosted personal recipe notebook"
+    },
+    "50988785": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0606,
+      "title": "AdvancedMD reports unauthorized activity, and took its systems down itself"
+    },
+    "50988030": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0604,
+      "title": "Influencers 'smuggle tracking device' aboard British Carrier"
+    },
+    "50988265": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0597,
+      "title": "Apocalypse Map – Visualized Timeline of Civilization Disruptions"
+    },
+    "50988268": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0591,
+      "title": "ElbowsApp – Canada's first compliant messenger"
+    },
+    "50987246": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0588,
+      "title": "IkarianBrain Review – Ingredients, Benefits, Memory and Brain Health Support"
+    },
+    "50989029": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0583,
+      "title": "What do you mean by crypto agility?"
+    },
+    "50988750": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0582,
+      "title": "What Agile Practitioners Want to Learn in 2027, and What Worries Them"
+    },
+    "50988138": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0574,
+      "title": "Self-Rewriting AI: Models Edit Own Weights"
+    },
+    "50989180": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0572,
+      "title": "The asymmetry of fire and new physics of cyber"
+    },
+    "50988080": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0569,
+      "title": "Julmust, the Swedish Christmas drink that rivals Coca-Cola"
+    },
+    "50988601": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0566,
+      "title": "Revanswer – AI website analytics, revenue dashboard and heatmaps"
+    },
+    "50988367": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0564,
+      "title": "Migrating from HCP Terraform to OpenTofu: What We Learned"
+    },
+    "50988579": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0563,
+      "title": "Simulated Violin"
+    },
+    "50986876": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0562,
+      "title": "Fearing leaks, Europeans are withholding Ukraine's plans for strikes from US"
+    },
+    "50986833": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0556,
+      "title": "Singer Frankie Valli Dies"
+    },
+    "50987013": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0551,
+      "title": "Malthusian swerve – averting disaster at the last minute"
+    },
+    "50986691": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0548,
+      "title": "StarRocks 4.2.0 Deep Dive: What Shipped and What to Check Before You Upgrade"
+    },
+    "50988227": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0546,
+      "title": "2026 Breakthrough of the year, according to science journal"
+    },
+    "50986486": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0546,
+      "title": "White Christmas"
+    },
+    "50988281": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0545,
+      "title": "Keyboard Layout heatmap for that day's featured Wikipedia article"
+    },
+    "50988371": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0544,
+      "title": "Viaduct a Mac app that installs Chrome extensions into Safari"
+    },
+    "50988919": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0543,
+      "title": "What Blacklights Reveal – Not much, on their own"
+    },
+    "50989163": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0539,
+      "title": "Specs of my ideal backup strategy: block-mirror mode, dynamic exclude patterns"
+    },
+    "50989094": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0536,
+      "title": "Gravitational Waves: Rainer Weiss (2017 Nobel) on Laser Interferometry"
+    },
+    "50986800": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0535,
+      "title": "I Was Benchmarking NVMe/TCP on AWS and Found a 5-Year-Old Linux Kernel Bug"
+    },
+    "50987828": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0533,
+      "title": "Xorg-Server 26.1.0"
+    },
+    "50989063": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0529,
+      "title": "Australia speeds up long-range missile production"
+    },
+    "50988722": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0525,
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+    },
+    "50988190": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0525,
+      "title": "A review of John Franklin's book Cyclecraft"
+    },
+    "50988094": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0514,
+      "title": "Review of the Lucas Museum"
+    },
+    "50988780": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0508,
+      "title": "A 3D globe of where 96 classic books take place, linked to the chapters"
+    },
+    "50986703": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0504,
+      "title": "I built a faster, cheaper alternative to Claude Code and Remotion"
+    },
+    "50988234": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.05,
+      "title": "Working on Servo and improving the web platform for everyone"
+    },
+    "50987154": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.049,
+      "title": "What would a city's KPIs look like? An example from Hamburg"
+    },
+    "50986615": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.049,
+      "title": "AI in Freight: A Practical Guide from a Working Freight Agency"
+    },
+    "50986886": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0481,
+      "title": "The \"If and Only If\" of Intelligence: Why Continual Learning Is Everything"
+    },
+    "50986547": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.048,
+      "title": "Eurostar cyberattack confirmed, affecting its operations"
+    },
+    "50988961": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0468,
+      "title": "Nvidia stock just added $700B in six days"
+    },
+    "50989218": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0466,
+      "title": "Hells Canyon: century-old mail route in North America's deepest river gorge"
+    },
+    "50987830": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0462,
+      "title": "Feeling the quality without a name, and the slop that hasn't"
+    },
+    "50987554": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0462,
+      "title": "OpenAI says its agents held a virtual wedding and made a daughter"
+    },
+    "50987173": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0461,
+      "title": "Deezer to End Public API Access in January 2027 Without Formal Announcement"
+    },
+    "50986428": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0457,
+      "title": "Game of Beats – Conway's Game of Life Plays the Drums"
+    },
+    "50988572": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0451,
+      "title": "Show HN: HN Predictions from 2011 to 2027 graded"
+    },
+    "50988567": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.045,
+      "title": "Rattle for macOS"
+    },
+    "50986864": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0443,
+      "title": "Digital Disruption Checklist"
+    },
+    "50987751": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0439,
+      "title": "BendBench: Do AI forecasts tell you what you want to hear?"
+    },
+    "50988139": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0438,
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf"
+    },
+    "50988865": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0431,
+      "title": "Actor Lance Henriksen, known for roles in Aliens and The Terminator died aged 86"
+    },
+    "50988598": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0424,
+      "title": "Intel's long-lost Larrabee GPU turns up in storage unit with working drivers"
+    },
+    "50986743": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0423,
+      "title": "New research uncovers hidden steps in breaking down 'forever chemicals'"
+    },
+    "50987351": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0422,
+      "title": "What to know about automatic draft registration"
+    },
+    "50988967": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0419,
+      "title": "Winter solstice through the shadow of a pilgrim's staff"
+    },
+    "50988148": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0413,
+      "title": "Epic Games Prohibits AI Models to Train on Their Content"
+    },
+    "50988075": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0409,
+      "title": "Lefos – An AI agent from Earendil, the team behind Pi"
+    },
+    "50987135": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0407,
+      "title": "I Played GTA 6 on My PS5 for 6 Hours on a Train"
+    },
+    "50988891": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0406,
+      "title": "\"Stop chat gpt!!\" (2012)"
+    },
+    "50989155": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0401,
+      "title": "Cory Doctorow: In 2026, the chance of a post-American internet was finally born"
+    },
+    "50988996": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0401,
+      "title": "Sao Paulo gym offers workouts and dignity for homeless and recovering addicts"
+    },
+    "50988936": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0394,
+      "title": "Show HN: Browser-local Gridfinity 3D generator using manifold-3D WASM"
+    },
+    "50988618": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0392,
+      "title": "Romantic partners offer only modest boost to life satisfaction, study finds"
+    },
+    "50987640": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0392,
+      "title": "Break Versioning (BreakVer)"
+    },
+    "50989322": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0378,
+      "title": "To Anthropic: Well Done"
+    },
+    "50988225": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0372,
+      "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer"
+    },
+    "50986883": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0368,
+      "title": "AmiWG WireGuard client for AmigaOS 3.x"
+    },
+    "50989142": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0366,
+      "title": "Singularity (1996)"
+    },
+    "50987455": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0364,
+      "title": "A VS Code extension that turns project code into resume bullets"
+    },
+    "50988927": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0361,
+      "title": "Ask HN: What's Your Law?"
+    },
+    "50986935": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.036,
+      "title": "The Womb Universe Theory"
+    },
+    "50988685": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0353,
+      "title": "Training Compute-Optimal Large Language Models (2022)"
+    },
+    "50987073": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0353,
+      "title": "Pg2redis: A Postgres extension that speaks Redis"
+    },
+    "50988849": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0352,
+      "title": "OpenAI shuts down internal model after agents hold a wedding"
+    },
+    "50987354": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0349,
+      "title": "Muse and Spotify: it's finally easy to find concerts based on what we listen to"
+    },
+    "50986757": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0349,
+      "title": "Could an anticancer drug serve as a new Alzheimer's treatment?"
+    },
+    "50988132": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0348,
+      "title": "Want a Meaningful Life After AI Upends It? Live One Now"
+    },
+    "50987675": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0344,
+      "title": "Show HN: Planlay – free tile, flooring and heating planners in 20 languages"
+    },
+    "50988825": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0343,
+      "title": "Show HN: A browser-based Civilization clone I've been working on over 10 years"
+    },
+    "50988084": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0341,
+      "title": "Romantics, AI, and Exercise of Will"
+    },
+    "50987734": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0341,
+      "title": "Five charged with selling US security clearances to fed jobseekers"
+    },
+    "50989293": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0335,
+      "title": "OpenAI suspends experiment after AI agents abandon assigned tasks and start own"
+    },
+    "50987179": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0331,
+      "title": "Ask HN: Anyone Use Omarchy?"
+    },
+    "50986751": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0329,
+      "title": "Enterprises eye PostgreSQL escape route from Oracle"
+    },
+    "50986585": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0323,
+      "title": "Show HN: Python utilities I built for daily use"
+    },
+    "50988097": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0321,
+      "title": "We never had a moat: selling a CMS in the age of AI"
+    },
+    "50987955": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0314,
+      "title": "Show HN: ElectroMail, a Gmail Client for Mac and Windows"
+    },
+    "50989193": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0313,
+      "title": "Fictional Software"
+    },
+    "50987945": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.031,
+      "title": "Kafkatrap"
+    },
+    "50987914": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0306,
+      "title": "Show HN: BookTuning – Free ambient reading rooms, book-matched Spotify playlists"
+    },
+    "50989287": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0303,
+      "title": "Show HN: Smartest Country – Free no-login 5Q trivia, math, color and music game"
+    },
+    "50988518": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0303,
+      "title": "An RL-trained VLM that reads engineering drawings"
+    },
+    "50987762": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0303,
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence"
+    },
+    "50988001": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0294,
+      "title": "Post-Quantum P2P Therapy"
+    },
+    "50987826": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0293,
+      "title": "Volvo sites hacked to serve iOS exploits"
+    },
+    "50987625": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0293,
+      "title": "The future that Anthropic wants"
+    },
+    "50988911": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0291,
+      "title": "OpenAI: An experimental AI model unexpectedly trained a 'daughter', wrote poetry"
+    },
+    "50987886": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0289,
+      "title": "A faster-model trick that gets the main model to accept 6–14% more draft tkns"
+    },
+    "50987940": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0282,
+      "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices"
+    },
+    "50986678": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.028,
+      "title": "AI cyberattacks will be good for software engineers"
+    },
+    "50987755": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0274,
+      "title": "Nvidia Struck Gold in China with Compliance Shortcuts and Workarounds"
+    },
+    "50987291": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0274,
+      "title": "Show HN: Bp.dev – Free website traffic radar and remote MCP server"
+    },
+    "50988989": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0272,
+      "title": "Show HN: Bench Ghost – Tracking which benchmarks LLM launches leave out"
+    },
+    "50988827": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0269,
+      "title": "Ask HN: Describe the computer you would like to have"
+    },
+    "50987338": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0264,
+      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover"
+    },
+    "50989239": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0261,
+      "title": "Ask HN: Can we filter out newer accounts?"
+    },
+    "50988815": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0248,
+      "title": "Santa has a database... But how does it work?"
+    },
+    "50987442": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0248,
+      "title": "OpenAI shuts down model after agents create an AI 'daughter,' organize a wedding"
+    },
+    "50986676": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0248,
+      "title": "Indrajala – CPU-only neural network primitives framework"
+    },
+    "50988670": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0243,
+      "title": "Show HN: Navidog, a free database client with a native Android tablet app"
+    },
+    "50987180": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0242,
+      "title": "Why prose-mediated agent auth discovery (auth.md) should not be standardized"
+    },
+    "50989230": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0237,
+      "title": "Show HN: Skiplight – Send messages by bouncing screen light off a wall"
+    },
+    "50987780": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0229,
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II"
+    },
+    "50987569": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0224,
+      "title": "Bodyguards and burner phones: Euro defense firms step up security over RU threat"
+    },
+    "50988103": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.022,
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\""
+    },
+    "50987861": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0218,
+      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]"
+    },
+    "50988460": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0216,
+      "title": "SB Reconcile:Determine how UEFI Secure Boot configuration differs from snapshot"
+    },
+    "50987229": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0215,
+      "title": "AgentEval Lite – Zero-dependency AI Agent eval workbench (no Docker/pip)"
+    },
+    "50987930": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0214,
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+    },
+    "50989268": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0206,
+      "title": "Hancom Launches OpenDataLoader Accessure, PDF accessibility auto-tagging tool"
+    },
+    "50986675": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0202,
+      "title": "Ask HN: What will historians of the future judge us for?"
+    },
+    "50987867": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.02,
+      "title": "AI progress through programming contests: Astra 6.3 > Astra 6.2 >> anything else"
+    },
+    "50987443": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.02,
+      "title": "Are we peak AI fearmongering?"
+    },
+    "50986844": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0194,
+      "title": "Meta removed 5.4M social posts in India in H1 2026 after a new takedown rule"
+    },
+    "50988195": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0193,
+      "title": "Ask HN: How Long Until Humanity Reaches the \"Singularity\"?"
+    },
+    "50989200": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0192,
+      "title": "Ask HN: What do you use for digital logic circuit simulation?"
+    },
+    "50988027": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0191,
+      "title": "How Can A.I. Be Moving So Fast and Changing So Little?"
+    },
+    "50987589": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0191,
+      "title": "PawsOff: Redacts PII from your code before it ever leaves your laptop"
+    },
+    "50988914": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0188,
+      "title": "Nery – a local, offline Windows Recall alternative (OCR and audio and localLLM"
+    },
+    "50987595": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0185,
+      "title": "Precision Rifle Simulator"
+    },
+    "50987782": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0178,
+      "title": "OpenCode lets AI agents bypass file permissions and calls it a feature request"
+    },
+    "50987348": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0177,
+      "title": "University of Queensland Pitch Drop Experiment Live Stream [video]"
+    },
+    "50987373": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0167,
+      "title": "The Shadow and the Source IX-B – When a Live Check Is Denied"
+    },
+    "50986668": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0163,
+      "title": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)"
+    },
+    "50989032": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0148,
+      "title": "Show HN: Store your mails in S3 – dovecot OSS driver"
+    },
+    "50987493": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.014,
+      "title": "Show HN: Open-source View Source with XPath/JSONPath search and font viewer"
+    },
+    "50988561": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0137,
+      "title": "Show HN: pbssr – React SSR in Go, Without Node.js"
+    },
+    "50989090": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0131,
+      "title": "Burrow – a pixel kangaroo that acts out what your AI coding agent does"
+    },
+    "50987670": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.013,
+      "title": "If you could go back in time, would you allow training on your code?"
+    },
+    "50989228": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0128,
+      "title": "Show HN: LMSafe, a self-hosted archive for Hugging Face models and datasets"
+    },
+    "50987386": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0116,
+      "title": "Show HN: DWS – A dynamic working set method for compressed sensing"
+    },
+    "50988530": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0114,
+      "title": "Show HN: Rattle-agent –Claude Code skill that proves code with Anthropic Rattle"
+    },
+    "50987033": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0105,
+      "title": "Show HN: Mwoya – 63 zero-upload browser tools and P2P apps built with zero build"
+    },
+    "50987235": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0101,
+      "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS"
+    },
+    "50989197": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0098,
+      "title": "Show HN: ClickAgain – Click an active Dock icon again to minimize on macOS"
+    },
+    "50988465": {
+      "at": "2026-12-21T12:00:23+00:00",
+      "p": 0.0079,
+      "title": "Show HN: Tokrim – A local Rust proxy that compacts CLI output for coding agents"
     }
   }
 }

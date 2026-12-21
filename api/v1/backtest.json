@@ -2,53 +2,46 @@
   "threshold": 0.5,
   "days": [
     {
-      "day": "2026-10-15",
-      "stories": 281,
+      "day": "2026-10-14",
+      "stories": 9,
       "called": 0,
       "called_hits": 0,
-      "hits": 7
+      "hits": 1
     },
     {
       "day": "2026-10-16",
-      "stories": 757,
-      "called": 1,
+      "stories": 362,
+      "called": 0,
       "called_hits": 0,
-      "hits": 32
+      "hits": 6
     },
     {
       "day": "2026-10-17",
-      "stories": 40,
+      "stories": 437,
       "called": 0,
       "called_hits": 0,
-      "hits": 3
-    },
-    {
-      "day": "2026-10-18",
-      "stories": 199,
-      "called": 0,
-      "called_hits": 0,
-      "hits": 10
+      "hits": 26
     },
     {
       "day": "2026-10-19",
-      "stories": 782,
+      "stories": 326,
       "called": 1,
       "called_hits": 0,
-      "hits": 33
+      "hits": 19
     },
     {
       "day": "2026-10-20",
-      "stories": 80,
-      "called": 0,
+      "stories": 885,
+      "called": 1,
       "called_hits": 0,
-      "hits": 4
+      "hits": 37
     },
     {
-      "day": "2026-10-21",
-      "stories": 293,
+      "day": "2026-10-22",
+      "stories": 377,
       "called": 0,
       "called_hits": 0,
-      "hits": 12
+      "hits": 13
     }
   ]
 }

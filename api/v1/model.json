@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-20T10:15:11+00:00",
+  "generated_at": "2026-12-21T12:00:23+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-16",
-    "to": "2026-10-21"
+    "from": "2026-09-17",
+    "to": "2026-10-22"
   },
   "training": {
-    "stories": 9725,
-    "hits": 416
+    "stories": 9581,
+    "hits": 409
   },
   "held_out": {
-    "stories": 2432
+    "stories": 2396
   },
   "model": {
     "type": "logistic regression",
     "C": 0.1,
-    "validation_roc_auc": 0.576
+    "validation_roc_auc": 0.6439
   },
   "metrics": {
-    "roc_auc": 0.6339,
-    "average_precision": 0.0738,
-    "brier": 0.0442,
-    "base_rate": 0.0415,
-    "held_out": 2432,
+    "roc_auc": 0.6526,
+    "average_precision": 0.093,
+    "brier": 0.0508,
+    "base_rate": 0.0426,
+    "held_out": 2396,
     "calibration": [
       {
-        "predicted": 0.0376,
-        "observed": 0.0132,
-        "n": 304
+        "predicted": 0.0458,
+        "observed": 0.0233,
+        "n": 300
       },
       {
-        "predicted": 0.0573,
-        "observed": 0.0164,
-        "n": 304
+        "predicted": 0.0738,
+        "observed": 0.02,
+        "n": 300
       },
       {
-        "predicted": 0.0729,
-        "observed": 0.0329,
-        "n": 304
+        "predicted": 0.0955,
+        "observed": 0.0233,
+        "n": 300
       },
       {
-        "predicted": 0.0876,
-        "observed": 0.0526,
-        "n": 304
+        "predicted": 0.1174,
+        "observed": 0.0333,
+        "n": 300
       },
       {
-        "predicted": 0.1023,
-        "observed": 0.0526,
-        "n": 304
+        "predicted": 0.139,
+        "observed": 0.0435,
+        "n": 299
       },
       {
-        "predicted": 0.1192,
-        "observed": 0.0395,
-        "n": 304
+        "predicted": 0.1639,
+        "observed": 0.0535,
+        "n": 299
       },
       {
-        "predicted": 0.1413,
-        "observed": 0.0395,
-        "n": 304
+        "predicted": 0.1952,
+        "observed": 0.0468,
+        "n": 299
       },
       {
-        "predicted": 0.2001,
-        "observed": 0.0855,
-        "n": 304
+        "predicted": 0.262,
+        "observed": 0.097,
+        "n": 299
       }
     ]
   },
   "features": {
     "raises": [
       {
-        "feature": "author_hit_rate",
-        "weight": 4.0107
-      },
-      {
         "feature": "domain_hit_rate",
-        "weight": 4.0081
+        "weight": 4.0644
       },
       {
-        "feature": "domain:github.com",
-        "weight": 0.3342
+        "feature": "author_hit_rate",
+        "weight": 3.9307
+      },
+      {
+        "feature": "domain:bbc.com",
+        "weight": 0.3042
+      },
+      {
+        "feature": "like",
+        "weight": 0.2732
       },
       {
         "feature": "has_number",
-        "weight": 0.2989
+        "weight": 0.2616
       },
       {
-        "feature": "domain:anthropic.com",
-        "weight": 0.2451
+        "feature": "com",
+        "weight": 0.2604
       },
       {
-        "feature": "google",
-        "weight": 0.2438
+        "feature": "domain:economist.com",
+        "weight": 0.2158
       },
       {
-        "feature": "domain:cnbc.com",
-        "weight": 0.2362
-      },
-      {
-        "feature": "models",
-        "weight": 0.231
+        "feature": "domain:theguardian.com",
+        "weight": 0.1842
       }
     ],
     "lowers": [
       {
         "feature": "is_show",
-        "weight": -0.5576
+        "weight": -0.4985
       },
       {
         "feature": "ai",
-        "weight": -0.4371
-      },
-      {
-        "feature": "domain:youtube.com",
-        "weight": -0.3929
-      },
-      {
-        "feature": "avg_word_len",
-        "weight": -0.3032
-      },
-      {
-        "feature": "domain:news.ycombinator.com",
-        "weight": -0.2976
-      },
-      {
-        "feature": "is_weekend",
-        "weight": -0.2916
+        "weight": -0.4632
       },
       {
         "feature": "hour_competition",
-        "weight": -0.2345
+        "weight": -0.3293
+      },
+      {
+        "feature": "avg_word_len",
+        "weight": -0.3115
       },
       {
         "feature": "word_count",
-        "weight": -0.2323
+        "weight": -0.2682
+      },
+      {
+        "feature": "domain:youtube.com",
+        "weight": -0.223
+      },
+      {
+        "feature": "hour_sin",
+        "weight": -0.2141
+      },
+      {
+        "feature": "agents",
+        "weight": -0.1835
       }
     ]
   },
