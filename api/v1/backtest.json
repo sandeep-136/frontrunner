@@ -2,65 +2,51 @@
   "threshold": 0.5,
   "days": [
     {
-      "day": "2026-10-15",
-      "stories": 99,
-      "called": 0,
-      "called_hits": 0,
-      "hits": 2
-    },
-    {
-      "day": "2026-10-16",
-      "stories": 3,
-      "called": 0,
-      "called_hits": 0,
-      "hits": 0
-    },
-    {
-      "day": "2026-10-17",
-      "stories": 298,
-      "called": 0,
-      "called_hits": 0,
-      "hits": 10
-    },
-    {
       "day": "2026-10-18",
-      "stories": 437,
+      "stories": 185,
       "called": 0,
       "called_hits": 0,
-      "hits": 25
+      "hits": 12
     },
     {
       "day": "2026-10-19",
-      "stories": 6,
+      "stories": 776,
+      "called": 8,
+      "called_hits": 0,
+      "hits": 32
+    },
+    {
+      "day": "2026-10-20",
+      "stories": 13,
       "called": 0,
       "called_hits": 0,
       "hits": 0
     },
     {
-      "day": "2026-10-20",
-      "stories": 382,
-      "called": 0,
-      "called_hits": 0,
-      "hits": 13
-    },
-    {
       "day": "2026-10-21",
-      "stories": 774,
-      "called": 0,
+      "stories": 344,
+      "called": 1,
       "called_hits": 0,
-      "hits": 36
+      "hits": 12
     },
     {
       "day": "2026-10-22",
-      "stories": 7,
-      "called": 0,
+      "stories": 860,
+      "called": 9,
       "called_hits": 0,
-      "hits": 1
+      "hits": 33
     },
     {
       "day": "2026-10-23",
-      "stories": 378,
+      "stories": 7,
       "called": 0,
+      "called_hits": 0,
+      "hits": 0
+    },
+    {
+      "day": "2026-10-24",
+      "stories": 262,
+      "called": 1,
       "called_hits": 0,
       "hits": 13
     }
