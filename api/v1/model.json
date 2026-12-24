@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-23T11:39:28+00:00",
+  "generated_at": "2026-12-24T11:43:01+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-19",
-    "to": "2026-10-24"
+    "from": "2026-09-20",
+    "to": "2026-10-25"
   },
   "training": {
-    "stories": 9784,
-    "hits": 408
+    "stories": 9472,
+    "hits": 409
   },
   "held_out": {
-    "stories": 2447
+    "stories": 2369
   },
   "model": {
     "type": "logistic regression",
-    "C": 0.5,
-    "validation_roc_auc": 0.6131
+    "C": 0.1,
+    "validation_roc_auc": 0.6474
   },
   "metrics": {
-    "roc_auc": 0.6021,
-    "average_precision": 0.0662,
-    "brier": 0.0448,
-    "base_rate": 0.0417,
-    "held_out": 2447,
+    "roc_auc": 0.6469,
+    "average_precision": 0.0776,
+    "brier": 0.0435,
+    "base_rate": 0.0426,
+    "held_out": 2369,
     "calibration": [
       {
-        "predicted": 0.023,
-        "observed": 0.0196,
-        "n": 306
+        "predicted": 0.0308,
+        "observed": 0.0135,
+        "n": 297
       },
       {
-        "predicted": 0.0357,
-        "observed": 0.0229,
-        "n": 306
+        "predicted": 0.0501,
+        "observed": 0.0304,
+        "n": 296
       },
       {
-        "predicted": 0.0448,
-        "observed": 0.049,
-        "n": 306
+        "predicted": 0.0655,
+        "observed": 0.0236,
+        "n": 296
       },
       {
-        "predicted": 0.054,
-        "observed": 0.0294,
-        "n": 306
+        "predicted": 0.0794,
+        "observed": 0.0372,
+        "n": 296
       },
       {
-        "predicted": 0.0636,
-        "observed": 0.0588,
-        "n": 306
+        "predicted": 0.0939,
+        "observed": 0.0338,
+        "n": 296
       },
       {
-        "predicted": 0.0753,
-        "observed": 0.0294,
-        "n": 306
+        "predicted": 0.1102,
+        "observed": 0.0574,
+        "n": 296
       },
       {
-        "predicted": 0.0978,
-        "observed": 0.0556,
-        "n": 306
+        "predicted": 0.1299,
+        "observed": 0.0642,
+        "n": 296
       },
       {
-        "predicted": 0.2308,
-        "observed": 0.0689,
-        "n": 305
+        "predicted": 0.1823,
+        "observed": 0.0811,
+        "n": 296
       }
     ]
   },
   "features": {
     "raises": [
       {
-        "feature": "author_hit_rate",
-        "weight": 11.0265
-      },
-      {
         "feature": "domain_hit_rate",
-        "weight": 10.9516
+        "weight": 4.014
       },
       {
-        "feature": "meta",
-        "weight": 0.7355
+        "feature": "author_hit_rate",
+        "weight": 3.9228
       },
       {
-        "feature": "microsoft",
-        "weight": 0.7194
+        "feature": "has_number",
+        "weight": 0.2898
       },
       {
-        "feature": "duckdb",
-        "weight": 0.6707
+        "feature": "domain:theguardian.com",
+        "weight": 0.2328
       },
       {
-        "feature": "lost",
-        "weight": 0.6539
+        "feature": "like",
+        "weight": 0.2243
       },
       {
-        "feature": "died",
-        "weight": 0.6506
+        "feature": "domain:github.com",
+        "weight": 0.1838
       },
       {
-        "feature": "models",
-        "weight": 0.6293
+        "feature": "faster",
+        "weight": 0.1708
+      },
+      {
+        "feature": "com",
+        "weight": 0.1708
       }
     ],
     "lowers": [
       {
-        "feature": "domain:youtube.com",
-        "weight": -0.6422
+        "feature": "ai",
+        "weight": -0.518
       },
       {
         "feature": "is_show",
-        "weight": -0.554
+        "weight": -0.4835
       },
       {
-        "feature": "ai",
-        "weight": -0.5117
+        "feature": "avg_word_len",
+        "weight": -0.346
       },
       {
-        "feature": "domain:news.ycombinator.com",
-        "weight": -0.4607
+        "feature": "word_count",
+        "weight": -0.2839
       },
       {
-        "feature": "agents",
-        "weight": -0.4304
+        "feature": "hour_competition",
+        "weight": -0.2166
       },
       {
-        "feature": "china",
-        "weight": -0.4063
+        "feature": "has_question",
+        "weight": -0.1917
       },
       {
-        "feature": "mouse",
-        "weight": -0.4062
+        "feature": "domain:en.wikipedia.org",
+        "weight": -0.1814
       },
       {
-        "feature": "domain:anthropic.com",
-        "weight": -0.3756
+        "feature": "hour_sin",
+        "weight": -0.1721
       }
     ]
   },
