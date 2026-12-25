@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-24T11:43:01+00:00",
+  "generated_at": "2026-12-25T11:39:28+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-20",
-    "to": "2026-10-25"
+    "from": "2026-09-21",
+    "to": "2026-10-26"
   },
   "training": {
-    "stories": 9472,
-    "hits": 409
+    "stories": 9421,
+    "hits": 432
   },
   "held_out": {
-    "stories": 2369
+    "stories": 2356
   },
   "model": {
     "type": "logistic regression",
-    "C": 0.1,
-    "validation_roc_auc": 0.6474
+    "C": 0.5,
+    "validation_roc_auc": 0.6182
   },
   "metrics": {
-    "roc_auc": 0.6469,
-    "average_precision": 0.0776,
-    "brier": 0.0435,
-    "base_rate": 0.0426,
-    "held_out": 2369,
+    "roc_auc": 0.6525,
+    "average_precision": 0.0868,
+    "brier": 0.0461,
+    "base_rate": 0.0454,
+    "held_out": 2356,
     "calibration": [
       {
-        "predicted": 0.0308,
-        "observed": 0.0135,
-        "n": 297
+        "predicted": 0.0261,
+        "observed": 0.0068,
+        "n": 295
       },
       {
-        "predicted": 0.0501,
-        "observed": 0.0304,
-        "n": 296
+        "predicted": 0.0386,
+        "observed": 0.0102,
+        "n": 295
       },
       {
-        "predicted": 0.0655,
-        "observed": 0.0236,
-        "n": 296
+        "predicted": 0.0496,
+        "observed": 0.0475,
+        "n": 295
       },
       {
-        "predicted": 0.0794,
-        "observed": 0.0372,
-        "n": 296
+        "predicted": 0.0605,
+        "observed": 0.0576,
+        "n": 295
       },
       {
-        "predicted": 0.0939,
-        "observed": 0.0338,
-        "n": 296
+        "predicted": 0.0716,
+        "observed": 0.0272,
+        "n": 294
       },
       {
-        "predicted": 0.1102,
-        "observed": 0.0574,
-        "n": 296
+        "predicted": 0.0839,
+        "observed": 0.0714,
+        "n": 294
       },
       {
-        "predicted": 0.1299,
-        "observed": 0.0642,
-        "n": 296
+        "predicted": 0.1041,
+        "observed": 0.0578,
+        "n": 294
       },
       {
-        "predicted": 0.1823,
-        "observed": 0.0811,
-        "n": 296
+        "predicted": 0.204,
+        "observed": 0.085,
+        "n": 294
       }
     ]
   },
   "features": {
     "raises": [
       {
-        "feature": "domain_hit_rate",
-        "weight": 4.014
-      },
-      {
         "feature": "author_hit_rate",
-        "weight": 3.9228
+        "weight": 11.3754
       },
       {
-        "feature": "has_number",
-        "weight": 0.2898
+        "feature": "domain_hit_rate",
+        "weight": 11.2981
       },
       {
-        "feature": "domain:theguardian.com",
-        "weight": 0.2328
+        "feature": "software",
+        "weight": 0.6798
       },
       {
-        "feature": "like",
-        "weight": 0.2243
+        "feature": "think",
+        "weight": 0.6062
       },
       {
-        "feature": "domain:github.com",
-        "weight": 0.1838
+        "feature": "age",
+        "weight": 0.5991
       },
       {
-        "feature": "faster",
-        "weight": 0.1708
+        "feature": "mathematical",
+        "weight": 0.5739
       },
       {
-        "feature": "com",
-        "weight": 0.1708
+        "feature": "flock",
+        "weight": 0.5254
+      },
+      {
+        "feature": "10",
+        "weight": 0.5043
       }
     ],
     "lowers": [
       {
-        "feature": "ai",
-        "weight": -0.518
-      },
-      {
         "feature": "is_show",
-        "weight": -0.4835
+        "weight": -0.7192
       },
       {
-        "feature": "avg_word_len",
-        "weight": -0.346
+        "feature": "2026",
+        "weight": -0.5907
       },
       {
-        "feature": "word_count",
-        "weight": -0.2839
+        "feature": "agent",
+        "weight": -0.5271
       },
       {
-        "feature": "hour_competition",
-        "weight": -0.2166
+        "feature": "ai",
+        "weight": -0.3868
       },
       {
-        "feature": "has_question",
-        "weight": -0.1917
+        "feature": "engineering",
+        "weight": -0.3612
       },
       {
-        "feature": "domain:en.wikipedia.org",
-        "weight": -0.1814
+        "feature": "domain:wsj.com",
+        "weight": -0.3524
       },
       {
-        "feature": "hour_sin",
-        "weight": -0.1721
+        "feature": "domain:nytimes.com",
+        "weight": -0.3407
+      },
+      {
+        "feature": "new",
+        "weight": -0.3145
       }
     ]
   },
