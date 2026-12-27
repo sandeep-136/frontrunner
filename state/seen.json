@@ -8679,6 +8679,611 @@
       "at": "2026-12-26T11:06:50+00:00",
       "p": 0.0054,
       "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?"
+    },
+    "51071067": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0849,
+      "title": "RFC 9250: DNS over Dedicated QUIC Connections"
+    },
+    "51072023": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0791,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+    },
+    "51072595": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0749,
+      "title": "Human Clock"
+    },
+    "51071427": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0731,
+      "title": "The Linn Rekursiv Story"
+    },
+    "51071052": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0695,
+      "title": "The Cheesy Rules of Vulkan Bresenham Lines"
+    },
+    "51072208": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0678,
+      "title": "2026: FOSS Fell Off"
+    },
+    "51070847": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0589,
+      "title": "Hacker News, Out Loud"
+    },
+    "51072334": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0549,
+      "title": "'I'm 96 and have 15M followers': The grannies taking over TikTok"
+    },
+    "51072225": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0515,
+      "title": "2026 – Building a Better Web"
+    },
+    "51072336": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.05,
+      "title": "Asahi Linux Progress Linux 7.4"
+    },
+    "51072625": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0497,
+      "title": "Endings and Beginnings"
+    },
+    "51072633": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.049,
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)"
+    },
+    "51071250": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0485,
+      "title": "Rails Retry Storms: Why Backoff Needs Jitter"
+    },
+    "51071779": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0481,
+      "title": "Passphrases that let you mess up a little"
+    },
+    "51072140": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0479,
+      "title": "How you will not uncover Satoshi"
+    },
+    "51071180": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0476,
+      "title": "Intel lands up to $22B in Crescent Island AI GPU commitments from Chinese giants"
+    },
+    "51072016": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0456,
+      "title": "Things you should do on your website"
+    },
+    "51071910": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0451,
+      "title": "Ask HN: Writing a Book"
+    },
+    "51072049": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0449,
+      "title": "Fire departments are waiting years for new trucks"
+    },
+    "51072626": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0447,
+      "title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks"
+    },
+    "51071261": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0443,
+      "title": "The State of the Culture, 2024"
+    },
+    "51071064": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0441,
+      "title": "Found Object Art"
+    },
+    "51070875": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0435,
+      "title": "Why we still use SVG after moving our charts to Canvas"
+    },
+    "51072622": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0415,
+      "title": "If you want to become accustomed to local models"
+    },
+    "51071146": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0414,
+      "title": "Dav1d 1.6.0 Concorde"
+    },
+    "51071891": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0413,
+      "title": "Open Grind – free and open source Grindr client"
+    },
+    "51070989": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0409,
+      "title": "We made 366,469 boundary edges disappear without fixing a single triangle"
+    },
+    "51071759": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0389,
+      "title": "Live-action Legend of Zelda gets first trailer"
+    },
+    "51071514": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0389,
+      "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware"
+    },
+    "51070844": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0388,
+      "title": "Multitermism and the Landscape of Futures"
+    },
+    "51071574": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0379,
+      "title": "Macpow: Real-time power tree TUI for Apple Silicon"
+    },
+    "51071300": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0377,
+      "title": "The films 'Dracula' and 'Frankenstein' will enter the public domain on Jan. 1"
+    },
+    "51070805": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0377,
+      "title": "OSDFollow 1.0.1 GUI Realtime Log Follower"
+    },
+    "51072168": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0374,
+      "title": "Beating Neural Nets with Code"
+    },
+    "51071266": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0368,
+      "title": "We Indexed 3.52M Telegram Groups and Flagged 115,974 Scam Channels"
+    },
+    "51071463": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.036,
+      "title": "Disruption of writing processes by the semanticity of background speech (2012)"
+    },
+    "51071534": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0353,
+      "title": "OSMates, Parallels Alternative for macOS"
+    },
+    "51072159": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0348,
+      "title": "A garden of small programming language implementations"
+    },
+    "51071582": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0345,
+      "title": "NetBSD: The operating system that refuses to retire"
+    },
+    "51071450": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0342,
+      "title": "Here we go again IBM: Ansible Galaxy is down"
+    },
+    "51072486": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0338,
+      "title": "LiveMorph Camera for Language Exchange and Global Video Sessions"
+    },
+    "51071138": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0337,
+      "title": "Stryker – What is mutation testing?"
+    },
+    "51071072": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0332,
+      "title": "Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence"
+    },
+    "51072557": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.033,
+      "title": "The Burger, the Waistline and the Hospital Bed"
+    },
+    "51072286": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0329,
+      "title": "A guide for detecting AI Imagery [pdf]"
+    },
+    "51072569": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0323,
+      "title": "EPA Eliminates DEF Limp Mode Requirement for Diesel Trucks"
+    },
+    "51072067": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0322,
+      "title": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue"
+    },
+    "51070723": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0322,
+      "title": "Dossier – Secure Chat and Vault"
+    },
+    "51072242": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0321,
+      "title": "Open source and selhostable sandboxes for your agents"
+    },
+    "51071424": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0314,
+      "title": "OpenAI proves the non-rank part of BSD as well"
+    },
+    "51072416": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0311,
+      "title": "Largest Sand Battery Now in Operation (2025)"
+    },
+    "51072407": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0306,
+      "title": "AnchorBook and Other \"Design Languages\""
+    },
+    "51071248": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0303,
+      "title": "I have to bury my talent in yesterday"
+    },
+    "51071723": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0302,
+      "title": "Torrentech.org – Electronic Music Freex"
+    },
+    "51072452": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.03,
+      "title": "Harambe-shaped Cheeto sold for almost $100k (2017)"
+    },
+    "51070896": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0295,
+      "title": "Unto This Last and Other Essays on Political Economy, by John Ruskin"
+    },
+    "51071856": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0292,
+      "title": "My red lines for coding with AI"
+    },
+    "51070800": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0289,
+      "title": "Ask HN: How do I get a remote job?"
+    },
+    "51072022": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0287,
+      "title": "How the wren became the king of all birds"
+    },
+    "51072340": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0283,
+      "title": "Same Work, 5× the Cost: How Agent Harnesses Silently Break Prompt Caching"
+    },
+    "51072335": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0281,
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+    },
+    "51071879": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0277,
+      "title": "Scientists may be close to the biggest planetary discovery in nearly 200 years"
+    },
+    "51072563": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0276,
+      "title": "100,000x Engineer"
+    },
+    "51072282": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0276,
+      "title": "Villas, football and foreign tourists: Comoland, only for the rich"
+    },
+    "51071639": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0276,
+      "title": "Hyperliquid Rival Teams Up with Circle in $300M Deal"
+    },
+    "51072085": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0275,
+      "title": "Ask HN: Do you think AI is capable of making VR mainstream"
+    },
+    "51070911": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0275,
+      "title": "Big Tech's Worst Nightmare Is a Lawyer from New Mexico"
+    },
+    "51071888": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.027,
+      "title": "RatNES: A cycle-accurate formal model of the NES for speedrun lower bounds"
+    },
+    "51070874": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0266,
+      "title": "Running a website and NTP server on a Pentium MMX over a 115200 baud serial line"
+    },
+    "51072426": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0263,
+      "title": "Show HN: Quartz Key Sounds"
+    },
+    "51070962": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.026,
+      "title": "Subpostmaster and KC demand proper investigation of decades-old Post Office"
+    },
+    "51070767": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0259,
+      "title": "Waymo could face $2.5M penalty for transporting minors"
+    },
+    "51071911": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0251,
+      "title": "Bloodwright: Low-RAM browser automation with diff-only ARIA CLI and MCP"
+    },
+    "51072509": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0238,
+      "title": "He was one of the World's most wanted men. So he bought a west African country"
+    },
+    "51072020": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.023,
+      "title": "AI Coding Agent for Building Ambitious Software with No Limits"
+    },
+    "51071522": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0225,
+      "title": "Guardrails as API: What Go 1.28's .vet Files Change About Library Design"
+    },
+    "51071983": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.022,
+      "title": "Show HN: WorknProof – 3,247 startups, 1,156 with no careers page"
+    },
+    "51071605": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.022,
+      "title": "Miser – A security-first AI Gateway that saves you real money"
+    },
+    "51071947": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0217,
+      "title": "Show HN: RoboticsLab – Interactive 3D microcontroller workbench in WebGL"
+    },
+    "51072320": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0215,
+      "title": "Full Birch and Swinnerton-Dyer Conjecture"
+    },
+    "51071448": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0214,
+      "title": "Can AI fight cyber attacks?"
+    },
+    "51071623": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0211,
+      "title": "How can two expressions have the same referent but different senses?"
+    },
+    "51072468": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0208,
+      "title": "AI-Mediated Scholarly Production and Epistemic Collapse in Political Science [pdf]"
+    },
+    "51072529": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0202,
+      "title": "Show HN: A purchase bench for shopping agents"
+    },
+    "51071682": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0202,
+      "title": "Ask HN: Is anyone reading AI summary websites?"
+    },
+    "51072404": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.02,
+      "title": "Software factories should have a low output volume"
+    },
+    "51072321": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0197,
+      "title": "Nothing in engineering is deterministic anymore"
+    },
+    "51071355": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0195,
+      "title": "Show HN: Hacker News with the missing slop button"
+    },
+    "51071256": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0195,
+      "title": "Ask HN: Why are projects still not building for aarch64 Linux?"
+    },
+    "51072422": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0193,
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss"
+    },
+    "51070907": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0187,
+      "title": "Show HN: A black hole you can orbit, ray-traced in the browser"
+    },
+    "51072541": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0182,
+      "title": "Okay, who stole King Tut's Penis? (2010)"
+    },
+    "51072283": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0178,
+      "title": "How to buy a car in China and drive it to Europe: Journey to the West part 1"
+    },
+    "51072218": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0178,
+      "title": "Show HN: OpenSurgery – practice surgery in your browser"
+    },
+    "51071255": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0174,
+      "title": "Show HN: Urtext – Spotify Wrapped for your iMessage history"
+    },
+    "51072611": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.017,
+      "title": "FitnMuscles"
+    },
+    "51071562": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0161,
+      "title": "Show HN: DLP in Miser AI Gateway"
+    },
+    "51071280": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0157,
+      "title": "Show HN: Video Skills – Claude makes finished videos in code"
+    },
+    "51071076": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0156,
+      "title": "Show HN: Hertz Sync – Offline sample, MIDI and preset manager with VST3 DAW sync"
+    },
+    "51070859": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0154,
+      "title": "Show HN: Axiomlet – Deterministic policy checks for Git patches"
+    },
+    "51071388": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0152,
+      "title": "Ask HN: Have we figured out yet if some coding harnesses waste money?"
+    },
+    "51072037": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0151,
+      "title": "Show HN: Build a open source TUI base typing speed tester"
+    },
+    "51072284": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0149,
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?"
+    },
+    "51072473": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0146,
+      "title": "Show HN: Current OpenWrt 6.18 on the D-Link G416 A1 4G router"
+    },
+    "51071418": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0146,
+      "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA"
+    },
+    "51072317": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0144,
+      "title": "Ask HN: Why are certain projects AI-rewrite resistent?"
+    },
+    "51072308": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0143,
+      "title": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI"
+    },
+    "51071484": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0143,
+      "title": "Video Filters Who Took Down Anna's Archive? [video]"
+    },
+    "51071750": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0139,
+      "title": "Mistral's training opt-out skips some Vibe models, including DeepSeek"
+    },
+    "51072315": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0138,
+      "title": "Ask HN: Letter Writing\" Project, Advice?"
+    },
+    "51071862": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0138,
+      "title": "Show HN: Dooc – Orchestrate any file as a lemma of software for any intelligence"
+    },
+    "51072393": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0136,
+      "title": "Show HN: LibreShorts – Open-source portrait YouTube Shorts viewer for Android"
+    },
+    "51072388": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0131,
+      "title": "Why Evolution Is True"
+    },
+    "51070772": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0123,
+      "title": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]"
+    },
+    "51070856": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0122,
+      "title": "Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn"
+    },
+    "51072482": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0119,
+      "title": "Show HN: Atomic Punch – Curated CLI tool installer with offline rollback"
+    },
+    "51071341": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0116,
+      "title": "Show HN: DeepTrainer – An open-source framework for experimental AI research"
+    },
+    "51070732": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.011,
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents"
+    },
+    "51071978": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0107,
+      "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"
+    },
+    "51071127": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.0061,
+      "title": "Left-Wing Politics"
+    },
+    "51071822": {
+      "at": "2026-12-27T11:16:46+00:00",
+      "p": 0.006,
+      "title": "Vicarious Cognitive Dissonance"
     }
   }
 }
