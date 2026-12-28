@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-27T11:16:46+00:00",
+  "generated_at": "2026-12-28T13:25:27+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-23",
-    "to": "2026-10-28"
+    "from": "2026-09-24",
+    "to": "2026-10-29"
   },
   "training": {
-    "stories": 9644,
-    "hits": 414
+    "stories": 9549,
+    "hits": 412
   },
   "held_out": {
-    "stories": 2411
+    "stories": 2388
   },
   "model": {
     "type": "logistic regression",
-    "C": 0.5,
-    "validation_roc_auc": 0.6716
+    "C": 2.0,
+    "validation_roc_auc": 0.6
   },
   "metrics": {
-    "roc_auc": 0.6864,
-    "average_precision": 0.0866,
-    "brier": 0.0478,
-    "base_rate": 0.0419,
-    "held_out": 2411,
+    "roc_auc": 0.6137,
+    "average_precision": 0.0806,
+    "brier": 0.0455,
+    "base_rate": 0.0427,
+    "held_out": 2388,
     "calibration": [
       {
-        "predicted": 0.0332,
-        "observed": 0.0199,
-        "n": 302
+        "predicted": 0.0107,
+        "observed": 0.0167,
+        "n": 299
       },
       {
-        "predicted": 0.0506,
-        "observed": 0.0132,
-        "n": 302
+        "predicted": 0.0174,
+        "observed": 0.0167,
+        "n": 299
       },
       {
-        "predicted": 0.0647,
-        "observed": 0.0298,
-        "n": 302
+        "predicted": 0.023,
+        "observed": 0.0468,
+        "n": 299
       },
       {
-        "predicted": 0.0778,
-        "observed": 0.0133,
-        "n": 301
+        "predicted": 0.0297,
+        "observed": 0.0334,
+        "n": 299
       },
       {
-        "predicted": 0.0922,
-        "observed": 0.0332,
-        "n": 301
+        "predicted": 0.0371,
+        "observed": 0.0436,
+        "n": 298
       },
       {
-        "predicted": 0.1097,
-        "observed": 0.0664,
-        "n": 301
+        "predicted": 0.0472,
+        "observed": 0.0705,
+        "n": 298
       },
       {
-        "predicted": 0.138,
-        "observed": 0.0698,
-        "n": 301
+        "predicted": 0.0687,
+        "observed": 0.047,
+        "n": 298
       },
       {
-        "predicted": 0.2816,
-        "observed": 0.0897,
-        "n": 301
+        "predicted": 0.2127,
+        "observed": 0.0671,
+        "n": 298
       }
     ]
   },
   "features": {
     "raises": [
       {
-        "feature": "domain_hit_rate",
-        "weight": 11.5124
-      },
-      {
         "feature": "author_hit_rate",
-        "weight": 10.7284
+        "weight": 18.7215
       },
       {
-        "feature": "like",
-        "weight": 0.7513
+        "feature": "domain_hit_rate",
+        "weight": 17.9419
       },
       {
-        "feature": "tell hn",
-        "weight": 0.6883
+        "feature": "nixos",
+        "weight": 1.3856
       },
       {
-        "feature": "world",
-        "weight": 0.6261
+        "feature": "worse",
+        "weight": 1.3439
+      },
+      {
+        "feature": "flock",
+        "weight": 1.2581
+      },
+      {
+        "feature": "mathematical",
+        "weight": 1.2514
+      },
+      {
+        "feature": "died",
+        "weight": 1.2296
       },
       {
         "feature": "making",
-        "weight": 0.6068
-      },
-      {
-        "feature": "opus",
-        "weight": 0.5717
-      },
-      {
-        "feature": "ps5",
-        "weight": 0.5682
+        "weight": 1.1917
       }
     ],
     "lowers": [
       {
-        "feature": "ai",
-        "weight": -1.1331
+        "feature": "word",
+        "weight": -1.488
       },
       {
-        "feature": "is_show",
-        "weight": -0.604
+        "feature": "question",
+        "weight": -1.109
       },
       {
-        "feature": "domain:en.wikipedia.org",
-        "weight": -0.5198
-      },
-      {
-        "feature": "agent",
-        "weight": -0.3858
-      },
-      {
-        "feature": "agents",
-        "weight": -0.3751
-      },
-      {
-        "feature": "domain:medium.com",
-        "weight": -0.3669
+        "feature": "time",
+        "weight": -1.0065
       },
       {
         "feature": "app",
-        "weight": -0.3645
+        "weight": -0.9106
       },
       {
-        "feature": "hour_competition",
-        "weight": -0.3499
+        "feature": "trump",
+        "weight": -0.8991
+      },
+      {
+        "feature": "is_show",
+        "weight": -0.8779
+      },
+      {
+        "feature": "actually",
+        "weight": -0.8411
+      },
+      {
+        "feature": "live",
+        "weight": -0.8314
       }
     ]
   },
