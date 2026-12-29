@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-28T13:25:27+00:00",
+  "generated_at": "2026-12-29T12:49:16+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-24",
-    "to": "2026-10-29"
+    "from": "2026-09-25",
+    "to": "2026-10-30"
   },
   "training": {
-    "stories": 9549,
-    "hits": 412
+    "stories": 9796,
+    "hits": 409
   },
   "held_out": {
-    "stories": 2388
+    "stories": 2449
   },
   "model": {
     "type": "logistic regression",
-    "C": 2.0,
-    "validation_roc_auc": 0.6
+    "C": 0.1,
+    "validation_roc_auc": 0.6352
   },
   "metrics": {
-    "roc_auc": 0.6137,
-    "average_precision": 0.0806,
-    "brier": 0.0455,
-    "base_rate": 0.0427,
-    "held_out": 2388,
+    "roc_auc": 0.645,
+    "average_precision": 0.071,
+    "brier": 0.0424,
+    "base_rate": 0.0416,
+    "held_out": 2449,
     "calibration": [
       {
-        "predicted": 0.0107,
-        "observed": 0.0167,
-        "n": 299
+        "predicted": 0.037,
+        "observed": 0.0195,
+        "n": 307
       },
       {
-        "predicted": 0.0174,
-        "observed": 0.0167,
-        "n": 299
+        "predicted": 0.0545,
+        "observed": 0.0196,
+        "n": 306
       },
       {
-        "predicted": 0.023,
-        "observed": 0.0468,
-        "n": 299
+        "predicted": 0.0675,
+        "observed": 0.0229,
+        "n": 306
       },
       {
-        "predicted": 0.0297,
-        "observed": 0.0334,
-        "n": 299
+        "predicted": 0.0796,
+        "observed": 0.0327,
+        "n": 306
       },
       {
-        "predicted": 0.0371,
-        "observed": 0.0436,
-        "n": 298
+        "predicted": 0.0919,
+        "observed": 0.049,
+        "n": 306
       },
       {
-        "predicted": 0.0472,
-        "observed": 0.0705,
-        "n": 298
+        "predicted": 0.1052,
+        "observed": 0.0458,
+        "n": 306
       },
       {
-        "predicted": 0.0687,
-        "observed": 0.047,
-        "n": 298
+        "predicted": 0.1223,
+        "observed": 0.0588,
+        "n": 306
       },
       {
-        "predicted": 0.2127,
-        "observed": 0.0671,
-        "n": 298
+        "predicted": 0.1693,
+        "observed": 0.085,
+        "n": 306
       }
     ]
   },
@@ -72,69 +72,69 @@
     "raises": [
       {
         "feature": "author_hit_rate",
-        "weight": 18.7215
+        "weight": 4.075
       },
       {
         "feature": "domain_hit_rate",
-        "weight": 17.9419
+        "weight": 4.005
       },
       {
-        "feature": "nixos",
-        "weight": 1.3856
+        "feature": "domain:anthropic.com",
+        "weight": 0.4093
       },
       {
-        "feature": "worse",
-        "weight": 1.3439
+        "feature": "domain:github.com",
+        "weight": 0.2483
       },
       {
-        "feature": "flock",
-        "weight": 1.2581
+        "feature": "domain:cnbc.com",
+        "weight": 0.2244
       },
       {
-        "feature": "mathematical",
-        "weight": 1.2514
+        "feature": "domain:blog.cloudflare.com",
+        "weight": 0.2047
       },
       {
-        "feature": "died",
-        "weight": 1.2296
+        "feature": "has_number",
+        "weight": 0.191
       },
       {
-        "feature": "making",
-        "weight": 1.1917
+        "feature": "microsoft",
+        "weight": 0.1774
       }
     ],
     "lowers": [
       {
-        "feature": "word",
-        "weight": -1.488
-      },
-      {
-        "feature": "question",
-        "weight": -1.109
-      },
-      {
-        "feature": "time",
-        "weight": -1.0065
-      },
-      {
-        "feature": "app",
-        "weight": -0.9106
-      },
-      {
-        "feature": "trump",
-        "weight": -0.8991
-      },
-      {
         "feature": "is_show",
-        "weight": -0.8779
+        "weight": -0.51
       },
       {
-        "feature": "actually",
-        "weight": -0.8411
+        "feature": "domain:youtube.com",
+        "weight": -0.3836
       },
       {
-        "feature": "live",
-        "weight": -0.8314
+        "feature": "avg_word_len",
+        "weight": -0.3698
+      },
+      {
+        "feature": "ai",
+        "weight": -0.3604
+      },
+      {
+        "feature": "is_weekend",
+        "weight": -0.3092
+      },
+      {
+        "feature": "domain:news.ycombinator.com",
+        "weight": -0.2551
+      },
+      {
+        "feature": "word_count",
+        "weight": -0.2527
+      },
+      {
+        "feature": "agents",
+        "weight": -0.2323
       }
     ]
   },
