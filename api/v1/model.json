@@ -1,140 +1,140 @@
 {
-  "generated_at": "2026-12-29T12:49:16+00:00",
+  "generated_at": "2026-12-30T12:00:19+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-25",
-    "to": "2026-10-30"
+    "from": "2026-09-26",
+    "to": "2026-10-31"
   },
   "training": {
-    "stories": 9796,
-    "hits": 409
+    "stories": 9732,
+    "hits": 399
   },
   "held_out": {
-    "stories": 2449
+    "stories": 2433
   },
   "model": {
     "type": "logistic regression",
-    "C": 0.1,
-    "validation_roc_auc": 0.6352
+    "C": 0.5,
+    "validation_roc_auc": 0.6697
   },
   "metrics": {
-    "roc_auc": 0.645,
-    "average_precision": 0.071,
-    "brier": 0.0424,
-    "base_rate": 0.0416,
-    "held_out": 2449,
+    "roc_auc": 0.6481,
+    "average_precision": 0.0916,
+    "brier": 0.0479,
+    "base_rate": 0.0444,
+    "held_out": 2433,
     "calibration": [
       {
-        "predicted": 0.037,
-        "observed": 0.0195,
-        "n": 307
+        "predicted": 0.0299,
+        "observed": 0.0197,
+        "n": 305
       },
       {
-        "predicted": 0.0545,
-        "observed": 0.0196,
-        "n": 306
+        "predicted": 0.0442,
+        "observed": 0.0164,
+        "n": 304
       },
       {
-        "predicted": 0.0675,
-        "observed": 0.0229,
-        "n": 306
+        "predicted": 0.055,
+        "observed": 0.0263,
+        "n": 304
       },
       {
-        "predicted": 0.0796,
-        "observed": 0.0327,
-        "n": 306
+        "predicted": 0.0651,
+        "observed": 0.0428,
+        "n": 304
       },
       {
-        "predicted": 0.0919,
-        "observed": 0.049,
-        "n": 306
+        "predicted": 0.0763,
+        "observed": 0.0592,
+        "n": 304
       },
       {
-        "predicted": 0.1052,
-        "observed": 0.0458,
-        "n": 306
+        "predicted": 0.0912,
+        "observed": 0.0362,
+        "n": 304
       },
       {
-        "predicted": 0.1223,
-        "observed": 0.0588,
-        "n": 306
+        "predicted": 0.1172,
+        "observed": 0.0658,
+        "n": 304
       },
       {
-        "predicted": 0.1693,
-        "observed": 0.085,
-        "n": 306
+        "predicted": 0.2681,
+        "observed": 0.0888,
+        "n": 304
       }
     ]
   },
   "features": {
     "raises": [
       {
-        "feature": "author_hit_rate",
-        "weight": 4.075
-      },
-      {
         "feature": "domain_hit_rate",
-        "weight": 4.005
+        "weight": 11.4674
       },
       {
-        "feature": "domain:anthropic.com",
-        "weight": 0.4093
+        "feature": "author_hit_rate",
+        "weight": 10.4722
       },
       {
-        "feature": "domain:github.com",
-        "weight": 0.2483
+        "feature": "tell hn",
+        "weight": 0.7325
       },
       {
-        "feature": "domain:cnbc.com",
-        "weight": 0.2244
+        "feature": "like",
+        "weight": 0.6062
       },
       {
-        "feature": "domain:blog.cloudflare.com",
-        "weight": 0.2047
+        "feature": "opus",
+        "weight": 0.5739
       },
       {
-        "feature": "has_number",
-        "weight": 0.191
+        "feature": "tell",
+        "weight": 0.5446
       },
       {
-        "feature": "microsoft",
-        "weight": 0.1774
+        "feature": "esp32",
+        "weight": 0.5337
+      },
+      {
+        "feature": "google",
+        "weight": 0.4828
       }
     ],
     "lowers": [
       {
-        "feature": "is_show",
-        "weight": -0.51
-      },
-      {
-        "feature": "domain:youtube.com",
-        "weight": -0.3836
-      },
-      {
-        "feature": "avg_word_len",
-        "weight": -0.3698
-      },
-      {
         "feature": "ai",
-        "weight": -0.3604
+        "weight": -0.9398
       },
       {
-        "feature": "is_weekend",
-        "weight": -0.3092
+        "feature": "domain:en.wikipedia.org",
+        "weight": -0.5416
       },
       {
-        "feature": "domain:news.ycombinator.com",
-        "weight": -0.2551
+        "feature": "is_show",
+        "weight": -0.5235
       },
       {
-        "feature": "word_count",
-        "weight": -0.2527
+        "feature": "software",
+        "weight": -0.3477
       },
       {
-        "feature": "agents",
-        "weight": -0.2323
+        "feature": "app",
+        "weight": -0.346
+      },
+      {
+        "feature": "domain:medium.com",
+        "weight": -0.3458
+      },
+      {
+        "feature": "has_question",
+        "weight": -0.3206
+      },
+      {
+        "feature": "engine",
+        "weight": -0.3116
       }
     ]
   },
