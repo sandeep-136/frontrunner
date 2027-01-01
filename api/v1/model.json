@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-31T12:30:18+00:00",
+  "generated_at": "2027-01-01T12:57:46+00:00",
   "pipeline_version": "1.0.0",
   "source": "Hacker News (hn.algolia.com)",
   "label": "reached 100 points",
   "window": {
-    "from": "2026-09-27",
-    "to": "2026-11-01"
+    "from": "2026-09-28",
+    "to": "2026-11-02"
   },
   "training": {
-    "stories": 9408,
-    "hits": 420
+    "stories": 9677,
+    "hits": 417
   },
   "held_out": {
-    "stories": 2353
+    "stories": 2420
   },
   "model": {
     "type": "logistic regression",
     "C": 0.5,
-    "validation_roc_auc": 0.6684
+    "validation_roc_auc": 0.6659
   },
   "metrics": {
-    "roc_auc": 0.6519,
-    "average_precision": 0.0698,
-    "brier": 0.0471,
-    "base_rate": 0.0438,
-    "held_out": 2353,
+    "roc_auc": 0.6138,
+    "average_precision": 0.0633,
+    "brier": 0.0418,
+    "base_rate": 0.0421,
+    "held_out": 2420,
     "calibration": [
       {
-        "predicted": 0.0281,
-        "observed": 0.0136,
-        "n": 295
+        "predicted": 0.0146,
+        "observed": 0.0264,
+        "n": 303
       },
       {
-        "predicted": 0.0411,
-        "observed": 0.017,
-        "n": 294
+        "predicted": 0.023,
+        "observed": 0.0099,
+        "n": 303
       },
       {
-        "predicted": 0.0517,
-        "observed": 0.0238,
-        "n": 294
+        "predicted": 0.0289,
+        "observed": 0.033,
+        "n": 303
       },
       {
-        "predicted": 0.0631,
-        "observed": 0.0408,
-        "n": 294
+        "predicted": 0.0347,
+        "observed": 0.0594,
+        "n": 303
       },
       {
-        "predicted": 0.074,
-        "observed": 0.0476,
-        "n": 294
+        "predicted": 0.0403,
+        "observed": 0.0364,
+        "n": 302
       },
       {
-        "predicted": 0.0877,
-        "observed": 0.0578,
-        "n": 294
+        "predicted": 0.0468,
+        "observed": 0.0464,
+        "n": 302
       },
       {
-        "predicted": 0.1091,
-        "observed": 0.068,
-        "n": 294
+        "predicted": 0.0571,
+        "observed": 0.043,
+        "n": 302
       },
       {
-        "predicted": 0.2265,
-        "observed": 0.0816,
-        "n": 294
+        "predicted": 0.1323,
+        "observed": 0.0828,
+        "n": 302
       }
     ]
   },
@@ -72,69 +72,69 @@
     "raises": [
       {
         "feature": "author_hit_rate",
-        "weight": 11.4778
+        "weight": 11.6033
       },
       {
         "feature": "domain_hit_rate",
-        "weight": 10.9828
+        "weight": 11.0074
       },
       {
-        "feature": "mathematical",
-        "weight": 0.614
+        "feature": "invented",
+        "weight": 0.6588
       },
       {
-        "feature": "age",
-        "weight": 0.5758
+        "feature": "duckdb",
+        "weight": 0.6439
       },
       {
-        "feature": "software",
-        "weight": 0.5664
+        "feature": "domain:github.com",
+        "weight": 0.5725
       },
       {
-        "feature": "secret",
-        "weight": 0.5582
+        "feature": "programming",
+        "weight": 0.5115
       },
       {
-        "feature": "think",
-        "weight": 0.4871
+        "feature": "meta",
+        "weight": 0.5004
       },
       {
-        "feature": "deepseek",
-        "weight": 0.4864
+        "feature": "city",
+        "weight": 0.488
       }
     ],
     "lowers": [
       {
-        "feature": "is_show",
-        "weight": -0.7057
-      },
-      {
-        "feature": "agent",
-        "weight": -0.5605
-      },
-      {
-        "feature": "2026",
-        "weight": -0.4729
-      },
-      {
-        "feature": "app",
-        "weight": -0.3915
-      },
-      {
         "feature": "domain:youtube.com",
-        "weight": -0.3833
-      },
-      {
-        "feature": "power",
-        "weight": -0.3716
-      },
-      {
-        "feature": "domain:nytimes.com",
-        "weight": -0.3683
+        "weight": -0.8254
       },
       {
         "feature": "ai",
-        "weight": -0.3577
+        "weight": -0.6962
+      },
+      {
+        "feature": "agents",
+        "weight": -0.6307
+      },
+      {
+        "feature": "is_show",
+        "weight": -0.5013
+      },
+      {
+        "feature": "2026",
+        "weight": -0.4989
+      },
+      {
+        "feature": "agent",
+        "weight": -0.4107
+      },
+      {
+        "feature": "pdf",
+        "weight": -0.4003
+      },
+      {
+        "feature": "tech",
+        "weight": -0.3572
       }
     ]
   },
